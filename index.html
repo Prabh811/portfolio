@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhakar portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <header>
+        <!-- Nav bar -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-mark">P</span>
+                <span class="logo-text">Prabhakar</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#certification">Certifications</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" checked>
+                <label for="theme-switch">
+                    <span class="sun-icon"><img src="./images/star.png" alt="sun icon"></span>
+                    <span class="moon-icon"><img src="./images/sun.png" alt="moon icon"></span>
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home section  -->
+        <section id="home" class="home-section">
+            <div class="profile-area">
+                <img src="images/Prabhakar_Yadav_Passport_size_photo.jpg" alt="Profile photo" class="profile-photo">
+            </div>
+            <h1 class="greeting">Hello, I'm <span class="primary">Prabhakar Yadav</span></h1>
+            <p class="subtitle">
+                Full-Stack Developer crafting fast, responsive, and accessible web apps.
+            </p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/prabhakaryadav/" class="icon-btn" target="_blank"><img src="./images/linkedin.png" alt="linkedin icon"></a>
+                <a href="https://x.com/Prabhak76728148" class="icon-btn" target="_blank"><img src="./images/twitter.png" alt="twitter icon"></a>
+                <a href="https://www.instagram.com/prabh6578/" class="icon-btn" target="_blank"><img src="./images/instagram.png" alt="instagram icon"></a>
+                <a href="mailto:prabhakar810nit@gmail.com" class="icon-btn" target="_blank"><img src="./images/gmail.png" alt="Gmail icon"></a>
+            </div>
+            <div class="action-buttons">
+                <a href="resume/Prabhakar Yadav (Resume).pdf" class="btn primary-btn" target="_blank">Download resume</a>
+                <a href="#project" class="btn secondary-btn">View projects</a>
+            </div>
+        </section>
+
+        <!-- About section  -->
+        <section id="about" class="about-section">
+            <h2 class="about-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <img src="images/Prabhakar_Yadav_Passport_size_photo.jpg" alt="About profile" class="about-photo">
+                </div>
+                <div class="about-text">
+                    <p class="about-description">
+                        B.Tech graduate and detail-oriented developer from Lucknow, building clean UIs and robust backends with HTML, CSS, JavaScript, Reactjs, Nodejs and MongoDB. Passionate about shipping performant, tested features and learning modern web tooling.
+                    </p>
+                    <p class="about-description">
+                        Interests include full-stack engineering and tech. Comfortable with Git workflows, SQL, and JavaScript for API-driven backends.
+                    </p>
+                    <a href="#contact" class="btn read-more-btn">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- skills section  -->
+        <section id="skills" class="skills-section">
+            <h2 class="skills-title">My Skills</h2>
+            <div class="skill-card">
+                <div class="skill-info">
+                    <h3>HTML / CSS</h3>
+                    <span class="progress-percent">90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill html-skill"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-info">
+                    <h3>JavaScript</h3>
+                    <span class="progress-percent">80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill js-skill"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-info">
+                    <h3>Reactjs</h3>
+                    <span class="progress-percent">75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill react-skill"></div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-info">
+                    <h3>MongoDB</h3>
+                    <span class="progress-percent">80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill mongo-skill"></div>
+                </div>
+            </div>
+            <div class="soft-skills">
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <h3>Problem Solving</h3>
+                        <span class="progress-percent">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill problem-skill"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <h3>Communication</h3>
+                        <span class="progress-percent">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill communication-skill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services section  -->
+        <section id="services" class="services-section">
+            <h2 class="services-title">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><img src="./images/web_development.png" alt="web devele icon"></div>
+                    <h3>Web Development</h3>
+                    <p>
+                        Build responsive full-stack web apps that adapt smoothly across devices with clean, maintainable code.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./images/web_design.png" alt="web design icon"></div>
+                    <h3>Web Design</h3>
+                    <p>
+                        Design simple, user-friendly layouts focused on clarity, spacing, and readability for better user experience.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./images/database.png" alt="database icon"></div>
+                    <h3>Database Design</h3>
+                    <p>
+                        Structure relational and NoSQL databases to keep data consistent, performant, and easy to work with.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certification section  -->
+        <section id="certification" class="certificates-section">
+            <h2 class="certificates-title">Certificates</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <h3 class="certificate-name">Python</h3>
+                    <p class="certificate-desc">
+                        Completed and learned core to advanced Python concepts with hands-on practice.
+                    </p>
+                    <a href="https://www.hackerrank.com/certificates/1b15ceb260fd" class="certificate-btn" target="_blank">View Certificate</a>
+                </div>
+                <div class="certificate-card">
+                    <h3 class="certificate-name">Data Structures and Algorithms</h3>
+                    <p class="certificate-desc">
+                        Finished foundation course covering arrays, linked lists, trees, graphs and problem solving.
+                    </p>
+                    <a href="https://media.geeksforgeeks.org/courses/certificates/86a53e2b20e0c9c3cba5c4b0ca293a33.pdf" class="certificate-btn" target="_blank">View Certificate</a>
+                </div>
+                <div class="certificate-card">
+                    <h3 class="certificate-name">Git and GitHub</h3>
+                    <p class="certificate-desc">
+                        Worked with branching, merging, pull requests and collaboration on remote repositories.
+                    </p>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/KUHYQSFRE4PQ" class="certificate-btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project section  -->
+        <section id="project" class="projects-section">
+            <h2 class="projects-title">Latest Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3 class="project-name">Todo App</h3>
+                    <p class="project-desc">
+                        CRUD tasks with rename, duplicate and filter options built using Django and clean templates.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Portfolio Site</h3>
+                    <p class="project-desc">
+                        Responsive, accessible portfolio using semantic HTML and modern CSS layout techniques.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Weather App</h3>
+                    <p class="project-desc">
+                        Simple weather UI that shows city-wise temperature using an external API.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Landing Page</h3>
+                    <p class="project-desc">
+                        Single-page marketing site with hero banner, feature cards, and responsive grid layout.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Blog UI</h3>
+                    <p class="project-desc">
+                        Blog front-end with article cards, tags and a clean reading experience.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Auth System</h3>
+                    <p class="project-desc">
+                        Basic authentication module with login, registration and protected routes.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-name">Task Tracker</h3>
+                    <p class="project-desc">
+                        Track daily tasks, priorities and status with a minimal dashboard interface.
+                    </p>
+                    <a href="#" class="project-link">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section (Form section) -->
+        <section id="contact" class="contact-section">
+            <h2 class="contact-title">Contact Me</h2>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last-name" placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">E-mail Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="text" id="mobile" name="mobile" placeholder="+91 98xxxxx123">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="query">Write Your Query</label>
+                    <textarea id="query" name="query" rows="4" placeholder="How can I help?"></textarea>
+                </div>
+                <div class="form-action">
+                    <button type="submit" class="send-btn">Send Message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer section  -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-left">
+                <p>Let's collaborate on your next idea.</p>
+                <div class="footer-actions">
+                    <a href="tel:+919170341091" class="footer-btn">Call Me</a>
+                    <a href="mailto:prabhakar810nit@gmail.com" class="footer-btn">Email Me</a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#services">Services</a>
+                <a href="#certification">Certificates</a>
+                <a href="#project">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            2025 Prabhakar Yadav. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

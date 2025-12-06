@@ -1,0 +1,741 @@
+
+
+/* Reset some default margin/padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body and background */
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Main content area */
+main {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section titles */
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid #5a5cdb;
+    padding-bottom: 0.3rem;
+    max-width: max-content;
+}
+
+.primary {
+    color: #5a5cdb;
+    font-weight: 700;
+}
+
+/*
+======================
+II. HEADER & NAV
+======================
+*/
+
+/* Navbar styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #5a5cdb;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #fff;
+    font-weight: 700;
+}
+
+.logo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #fff;
+    color: #5a5cdb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text {
+    letter-spacing: 1px;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #eee;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #aeaaf7;
+}
+
+/* Theme toggle (checkbox) styling - static, visual only */
+.theme-toggle input[type="checkbox"] {
+    display: none;
+}
+
+.theme-toggle label {
+    cursor: default;
+    color: #eee;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.theme-toggle .sun-icon {
+    opacity: 1;
+}
+
+.theme-toggle .moon-icon {
+    opacity: 1;
+}
+
+/*
+======================
+III. BUTTONS & ACTIONS
+======================
+*/
+
+/* Action buttons container */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Base button styles */
+.btn {
+    padding: 0.7rem 1.6rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.primary-btn {
+    background-color: #5a5cdb;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #716fdc;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid #5a5cdb;
+    color: #5a5cdb;
+}
+
+.secondary-btn:hover {
+    background-color: #5a5cdb;
+    color: white;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.icon-btn {
+    background-color: #5a5cdb;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.icon-btn:hover {
+    background-color: #7e80f9;
+    transform: translateY(-2px);
+}
+
+/*
+======================
+IV. HOME SECTION
+======================
+*/
+
+.home-section {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.profile-area {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.greeting {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 1.8rem;
+    color: #555;
+}
+
+/*
+======================
+V. ABOUT SECTION
+======================
+*/
+
+.about-section {
+    margin-bottom: 3rem;
+}
+
+.about-content {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.about-image-wrapper {
+    flex: 1 1 220px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+    flex: 2 1 260px;
+}
+
+.about-description {
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+.read-more-btn {
+    background-color: #5a5cdb;
+    color: #fff;
+}
+
+/*
+======================
+VI. SKILLS SECTION
+======================
+*/
+
+.skills-section {
+    margin-bottom: 3rem;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: #5a5cdb;
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background-color: #e3e4ff;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #5a5cdb, #9189f8);
+    width: 0;
+    animation: fillBar 1.5s forwards;
+}
+
+@keyframes fillBar {
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--target-width, 80%);
+    }
+}
+
+/* Specific skill widths using CSS variables */
+.html-skill {
+    --target-width: 90%;
+}
+
+.js-skill {
+    --target-width: 80%;
+}
+
+.react-skill {
+    --target-width: 75%;
+}
+
+.mongo-skill {
+    --target-width: 80%;
+}
+
+.problem-skill {
+    --target-width: 85%;
+}
+
+.communication-skill {
+    --target-width: 80%;
+}
+
+.soft-skills {
+    margin-top: 1rem;
+}
+
+/*
+======================
+VII. SERVICES SECTION
+======================
+*/
+
+.services-section {
+    margin-bottom: 3rem;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.service-card {
+    background-color: #ffffff;
+    flex: 1 1 30%;
+    min-width: 250px;
+    padding: 1.5rem 1.2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+}
+
+.service-icon {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-card h3 {
+    color: #5a5cdb;
+    margin-bottom: 0.4rem;
+}
+
+.service-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/*
+======================
+VIII. CERTIFICATES SECTION
+======================
+*/
+
+.certificates-section {
+    margin-bottom: 3rem;
+}
+
+.certificates-grid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.certificate-card {
+    background-color: white;
+    flex: 1 1 28%;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.certificate-name {
+    color: #5a5cdb;
+    margin-bottom: 0.4rem;
+}
+
+.certificate-desc {
+    font-size: 0.9rem;
+    margin-bottom: 0.7rem;
+    color: #555;
+}
+
+.certificate-btn {
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    background-color: #5a5cdb;
+    color: white;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.certificate-btn:hover {
+    background-color: #7172dd;
+    transform: translateY(-2px);
+}
+
+/*
+======================
+IX. PROJECTS SECTION
+======================
+*/
+
+.projects-section {
+    margin-bottom: 3rem;
+}
+
+.projects-grid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.project-card {
+    background-color: white;
+    flex: 1 1 30%;
+    min-width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+}
+
+.project-name {
+    color: #5a5cdb;
+    margin-bottom: 0.3rem;
+}
+
+.project-desc {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem;
+}
+
+.project-link {
+    font-size: 0.9rem;
+    color: #5a5cdb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/*
+======================
+X. CONTACT SECTION
+======================
+*/
+
+.contact-section {
+    margin-bottom: 3rem;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: auto;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+textarea {
+    font-family: inherit;
+}
+
+.send-btn {
+    display: block;
+    width: 100%;
+    padding: 0.7rem;
+    background-color: #5a5cdb;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.send-btn:hover {
+    background-color: #716fdc;
+    transform: translateY(-2px);
+}
+
+/*
+======================
+XI. FOOTER SECTION
+======================
+*/
+
+.footer-section {
+    background-color: #5a5cdb;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 2rem;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-left {
+    flex: 1 1 40%;
+    text-align: left;
+}
+
+.footer-actions {
+    display: flex;
+    gap: 0.7rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-btn {
+    background-color: #746de0;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-btn:hover {
+    background-color: #9189f8;
+    transform: translateY(-2px);
+}
+
+.footer-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 0.8rem;
+    font-weight: 600;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 0.8rem;
+    font-size: 0.85rem;
+    color: #dfe1f5;
+}
+
+/*
+======================
+XII. RESPONSIVE DESIGN (Media Queries)
+======================
+*/
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .footer-left {
+        text-align: center;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .certificates-grid,
+    .projects-grid,
+    .services-grid,
+    .about-content {
+        flex-direction: column;
+    }
+
+    .certificate-card,
+    .project-card,
+    .service-card {
+        flex: 1 1 100%;
+        min-width: 100%;
+    }
+
+    main {
+        padding: 1.5rem 1rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .navbar {
+        padding: 0.8rem 1rem;
+    }
+
+    .greeting {
+        font-size: 1.6rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+}
